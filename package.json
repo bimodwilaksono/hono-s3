@@ -1,11 +1,12 @@
 {
   "name": "hono-s3",
   "scripts": {
-    "dev": "bun run --hot src/index.ts"
+    "dev": "bun run --hot src/index.ts",
+    "build": "tsc"
   },
   "dependencies": {
-    "@hot-updater/aws": "^0.25.6",
-    "@hot-updater/server": "^0.25.6",
+    "@hot-updater/aws": "0.32.0",
+    "@hot-updater/server": "0.32.0",
     "hono": "^4.11.4"
   },
   "devDependencies": {
