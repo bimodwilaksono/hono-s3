@@ -10,8 +10,6 @@ app.get('/', (c) => {
   return c.text('Hello Hono!')
 })
 
-app.on(["POST", "GET", "DELETE"], "/hot-updater/*", async (c) => {
-  return hotUpdater.handler(c.req.raw);
-});
+app.mount("/hot-updater", hotUpdater.handler);
 
 export default app
